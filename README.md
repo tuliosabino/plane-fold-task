@@ -14,3 +14,7 @@ The toolbar popup has three switches: Enabled, Fold description and Fold activit
 6. Reload any open Plane tab.
 
 To change the address later, edit `config.json`, run `python3 build.py` again and reload the extension.
+
+## License
+
+Public domain ([Unlicense](LICENSE)): do whatever you want with it.
