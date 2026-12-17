@@ -1,0 +1,18 @@
+.pf-bar {
+  cursor: pointer;
+  user-select: none;
+  margin: 8px 0;
+  padding: 4px 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgb(var(--color-text-300));
+  border-bottom: 1px solid rgb(var(--color-border-200));
+}
+
+.pf-bar:hover {
+  color: rgb(var(--color-text-100));
+}
+
+[data-pf-folded] {
+  display: none !important;
+}

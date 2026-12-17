@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { margin: 0; padding: 14px 16px; width: 260px; font: 14px system-ui, sans-serif; }
+    h1 { margin: 0 0 12px; font-size: 15px; }
+    label { margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; }
+    input { display: none; }
+    .switch { flex: none; width: 36px; height: 20px; border-radius: 10px; background: #bbb; position: relative; transition: background .15s; }
+    .switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: left .15s; }
+    input:checked + .switch { background: #4caf50; }
+    input:checked + .switch::after { left: 18px; }
+  </style>
+</head>
+<body>
+  <h1>Plane: fold task</h1>
+  <label>
+    <span>Enabled</span>
+    <input type="checkbox" data-key="enabled">
+    <span class="switch"></span>
+  </label>
+  <label>
+    <span>Fold description</span>
+    <input type="checkbox" data-key="foldDescription">
+    <span class="switch"></span>
+  </label>
+  <label>
+    <span>Fold activity</span>
+    <input type="checkbox" data-key="foldActivity">
+    <span class="switch"></span>
+  </label>
+  <script src="popup.js"></script>
+</body>
+</html>
